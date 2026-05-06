@@ -1,0 +1,4 @@
+interface:
+  display_name: "Polestar Resource Key Sync"
+  short_description: "Sync Polestar resource keys into lucida-account"
+  default_prompt: "Use $polestar-resource-key-sync to register Polestar resource keys in lucida-account and commit generated message properties."

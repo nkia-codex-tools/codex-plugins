@@ -1,0 +1,4 @@
+interface:
+  display_name: "Polestar Function/Menu Sync"
+  short_description: "Sync Polestar TSVs into account repos"
+  default_prompt: "Use $polestar-function-menu-sync to sync Polestar functions.tsv or menus.tsv into lucida-account and lucida-for-docker."

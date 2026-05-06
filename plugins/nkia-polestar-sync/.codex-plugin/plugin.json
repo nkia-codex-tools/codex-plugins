@@ -1,0 +1,17 @@
+{
+  "name": "nkia-polestar-sync",
+  "version": "0.1.0",
+  "description": "Bundle Polestar function/menu TSV sync and resource key sync workflows for lucida-account, lucida-meta, and lucida-for-docker.",
+  "author": {
+    "name": "NKIA"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "NKIA Polestar Sync",
+    "shortDescription": "Sync Polestar TSVs and resource keys into Lucida repositories.",
+    "defaultPrompt": [
+      "Polestar 기능 메뉴 등록해줘.",
+      "Polestar 리소스 키 등록해줘."
+    ]
+  }
+}
